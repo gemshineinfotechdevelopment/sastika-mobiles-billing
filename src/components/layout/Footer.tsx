@@ -9,11 +9,11 @@ export const Footer: React.FC = () => {
         <div className="flex items-center gap-2">
           <img
             src={sastikaLogo}
-            alt="Sastika Mobiles"
+            alt="Sri Sastikaa Mobiles"
             className="w-5 h-5 rounded-md object-contain border border-slate-200"
           />
           <span className="font-bold text-slate-800 tracking-wide uppercase text-[11px]">
-            SASTIKA MOBILES
+            SRI SASTIKAA MOBILES
           </span>
           <span className="text-slate-300">•</span>
           <span>High-Speed GST Billing & POS Software</span>

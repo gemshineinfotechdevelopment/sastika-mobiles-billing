@@ -1,4 +1,4 @@
-﻿import express from 'express';
+import express from 'express';
 import { User } from '../models/User.js';
 
 const router = express.Router();
@@ -13,7 +13,7 @@ router.get('/me', async (req, res) => {
         password: 'admin$123',
         name: 'Rajesh Kumar',
         role: 'admin',
-        shopName: 'Sastika Mobiles',
+        shopName: 'Sri Sastikaa Mobiles',
       });
     }
     res.json({ success: true, user });
@@ -57,7 +57,7 @@ router.post('/change-password', async (req, res) => {
         password: newPassword,
         name: 'Rajesh Kumar',
         role: 'admin',
-        shopName: 'Sastika Mobiles',
+        shopName: 'Sri Sastikaa Mobiles',
       });
     } else {
       user.password = newPassword;

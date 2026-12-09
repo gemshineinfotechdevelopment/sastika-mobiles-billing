@@ -15,7 +15,7 @@ export const InwardSlipModal: React.FC<InwardSlipModalProps> = ({
 }) => {
   if (!isOpen || !bill) return null;
 
-  const shopName = import.meta.env.VITE_SHOP_NAME || 'Sastika Mobiles';
+  const shopName = import.meta.env.VITE_SHOP_NAME || 'Sri Sastikaa Mobiles';
   const shopPhone = import.meta.env.VITE_SHOP_PHONE || '+91 98765 43210';
   const shopAddress = import.meta.env.VITE_SHOP_ADDRESS || 'Main Road, Bazaar Street, Tamil Nadu';
   const shopGstin = import.meta.env.VITE_SHOP_GSTIN || '33AAAAA0000A1Z5';
@@ -37,7 +37,7 @@ export const InwardSlipModal: React.FC<InwardSlipModalProps> = ({
                 </span>
               </div>
               <p className="text-slate-500 text-xs">
-                Verified Goods Receipt Note (GRN) • Sastika Mobiles Central Hub
+                Verified Goods Receipt Note (GRN) • Sri Sastikaa Mobiles Central Hub
               </p>
             </div>
           </div>

@@ -9,7 +9,7 @@ router.get('/', async (req, res) => {
     let settings = await Settings.findOne();
     if (!settings) {
       settings = await Settings.create({
-        shopName: process.env.SHOP_NAME || 'Sastika Mobiles',
+        shopName: process.env.SHOP_NAME || 'Sri Sastikaa Mobiles',
         gstin: process.env.SHOP_GSTIN || '33AAAAA0000A1Z5',
         phone: process.env.SHOP_PHONE || '+91 98765 43210',
         address: process.env.SHOP_ADDRESS || 'Main Road, Bazaar Street, Tamil Nadu',

@@ -17,7 +17,7 @@ export const Header: React.FC<HeaderProps> = ({
   serverLoading,
   onRefreshHealth,
 }) => {
-  const shopName = import.meta.env.VITE_SHOP_NAME || 'Sastika Mobiles';
+  const shopName = import.meta.env.VITE_SHOP_NAME || 'Sri Sastikaa Mobiles';
   const shopGstin = import.meta.env.VITE_SHOP_GSTIN || '33AAAAA0000A1Z5';
 
   return (

@@ -1,4 +1,4 @@
-// Initial mock data for Sastika Mobiles Billing Software
+// Initial mock data for Sri Sastikaa Mobiles Billing Software
 
 export let products = [
   {
@@ -292,6 +292,6 @@ export let bills = [
     totalTax: 3843.76,
     grandTotal: 25198,
     paymentMode: "UPI",
-    notes: "Thanks for shopping with Sastika Mobiles!"
+    notes: "Thanks for shopping with Sri Sastikaa Mobiles!"
   }
 ];

@@ -85,7 +85,7 @@ export const PrintBarcodeModal: React.FC<PrintBarcodeModalProps> = ({
               className="w-64 bg-white border border-slate-300 rounded-lg p-3 text-center shadow-xs space-y-1 font-mono"
             >
               <p className="font-extrabold text-[11px] text-slate-900 uppercase tracking-widest border-b border-slate-100 pb-1">
-                SASTIKA MOBILES
+                SRI SASTIKAA MOBILES
               </p>
               <p className="font-bold text-slate-900 text-xs line-clamp-1">{product.name}</p>
               {product.variant && (

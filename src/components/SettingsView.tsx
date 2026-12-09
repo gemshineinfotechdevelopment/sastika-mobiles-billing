@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Printer, Save, Check } from 'lucide-react';
 
 export const SettingsView: React.FC = () => {
-  const [shopName, setShopName] = useState('SASTIKA MOBILES');
+  const [shopName, setShopName] = useState('SRI SASTIKAA MOBILES');
   const [gstin, setGstin] = useState('33AAAAA0000A1Z5');
   const [phone, setPhone] = useState('+91 98765 43210');
   const [address, setAddress] = useState('124 Bazaar Main Road, Madurai, Tamil Nadu - 625001');

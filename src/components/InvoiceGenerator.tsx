@@ -36,7 +36,7 @@ export const InvoiceGenerator: React.FC<InvoiceGeneratorProps> = ({
   ]);
 
   const [paymentMode, setPaymentMode] = useState('UPI');
-  const [notes, setNotes] = useState('Thanks for shopping at Sastika Mobiles!');
+  const [notes, setNotes] = useState('Thanks for shopping at Sri Sastikaa Mobiles!');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 

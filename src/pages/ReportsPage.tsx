@@ -54,7 +54,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({
   const shopName =
     analytics?.shopSettings?.shopName ||
     import.meta.env.VITE_SHOP_NAME ||
-    'Sastika Mobiles';
+    'Sri Sastikaa Mobiles';
   const shopPhone =
     analytics?.shopSettings?.phone ||
     import.meta.env.VITE_SHOP_PHONE ||

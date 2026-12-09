@@ -21,7 +21,7 @@ export const DailyZReportModal: React.FC<DailyZReportModalProps> = ({
   const [loading, setLoading] = useState(false);
 
   // Shop details from database
-  const [shopName, setShopName] = useState('Sastika Mobiles');
+  const [shopName, setShopName] = useState('Sri Sastikaa Mobiles');
   const [shopPhone, setShopPhone] = useState('+91 98765 43210');
   const [shopAddress, setShopAddress] = useState('Main Road, Bazaar Street, Tamil Nadu');
   const [shopGstin, setShopGstin] = useState('33AAAAA0000A1Z5');
@@ -735,7 +735,7 @@ export const DailyZReportModal: React.FC<DailyZReportModalProps> = ({
                   END OF DAILY FISCAL CLOSING • ALL TRANSACTIONS RECONCILED DIRECTLY FROM SYSTEM DATABASE
                 </p>
                 <p className="text-[9px] text-slate-500 font-mono">
-                  Report generated on {new Date(reportData.generatedAt).toLocaleString('en-IN')} • Sastika Mobiles Billing POS v2.0
+                  Report generated on {new Date(reportData.generatedAt).toLocaleString('en-IN')} • Sri Sastikaa Mobiles Billing POS v2.0
                 </p>
               </div>
             </>

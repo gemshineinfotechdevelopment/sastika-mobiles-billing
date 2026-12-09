@@ -16,7 +16,7 @@ export const seedDatabaseIfEmpty = async () => {
         password: 'admin$123',
         name: 'Rajesh Kumar',
         role: 'admin',
-        shopName: 'Sastika Mobiles',
+        shopName: 'Sri Sastikaa Mobiles',
       });
       console.log('✅ Seeded default Admin User (officetest)');
     }
@@ -25,7 +25,7 @@ export const seedDatabaseIfEmpty = async () => {
     const settingsCount = await Settings.countDocuments();
     if (settingsCount === 0) {
       await Settings.create({
-        shopName: process.env.SHOP_NAME || 'Sastika Mobiles',
+        shopName: process.env.SHOP_NAME || 'Sri Sastikaa Mobiles',
         gstin: process.env.SHOP_GSTIN || '33AAAAA0000A1Z5',
         phone: process.env.SHOP_PHONE || '+91 98765 43210',
         address: process.env.SHOP_ADDRESS || 'Main Road, Bazaar Street, Tamil Nadu',
@@ -35,7 +35,7 @@ export const seedDatabaseIfEmpty = async () => {
           showQrCode: true,
           showImeiBarcode: true,
           printFooterNote:
-            'Thank you for shopping at Sastika Mobiles! Items with physical damage are not eligible for warranty.',
+            'Thank you for shopping at Sri Sastikaa Mobiles! Items with physical damage are not eligible for warranty.',
         },
       });
       console.log('✅ Seeded default Store Settings');

@@ -86,10 +86,10 @@ app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
     database: dbStatus,
-    message: 'Sastika Mobiles Billing API is running smoothly with MongoDB & Cloudinary',
+    message: 'Sri Sastikaa Mobiles Billing API is running smoothly with MongoDB & Cloudinary',
     timestamp: new Date().toISOString(),
     shop: {
-      name: process.env.SHOP_NAME || 'Sastika Mobiles',
+      name: process.env.SHOP_NAME || 'Sri Sastikaa Mobiles',
       gstin: process.env.SHOP_GSTIN || '33AAAAA0000A1Z5',
       phone: process.env.SHOP_PHONE || '+91 98765 43210',
     },
@@ -99,7 +99,7 @@ app.get('/api/health', (req, res) => {
 // Shop details endpoint
 app.get('/api/shop-info', (req, res) => {
   res.json({
-    name: process.env.SHOP_NAME || 'Sastika Mobiles',
+    name: process.env.SHOP_NAME || 'Sri Sastikaa Mobiles',
     gstin: process.env.SHOP_GSTIN || '33AAAAA0000A1Z5',
     phone: process.env.SHOP_PHONE || '+91 98765 43210',
     address: process.env.SHOP_ADDRESS || 'Main Road, Bazaar Street, Tamil Nadu',
@@ -135,7 +135,7 @@ app.get('*', (req, res) => {
   const indexPath = path.join(distPath, 'index.html');
   res.sendFile(indexPath, (err) => {
     if (err) {
-      res.status(200).send('Sastika Mobiles Billing API is running. (Vite Dev Server is at http://localhost:5173)');
+      res.status(200).send('Sri Sastikaa Mobiles Billing API is running. (Vite Dev Server is at http://localhost:5173)');
     }
   });
 });
@@ -154,7 +154,7 @@ app.use((err, req, res, _next) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`🚀 Sastika Mobiles Billing Server running on http://localhost:${PORT}`);
+  console.log(`🚀 Sri Sastikaa Mobiles Billing Server running on http://localhost:${PORT}`);
   console.log(`📦 Database: MongoDB (${process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/sastika_mobiles_billing'})`);
   console.log(`☁️ Cloudinary: ${process.env.CLOUDINARY_CLOUD_NAME ? 'Configured' : 'Needs Credentials in .env'}`);
   console.log(`📋 Health Check: http://localhost:${PORT}/api/health`);

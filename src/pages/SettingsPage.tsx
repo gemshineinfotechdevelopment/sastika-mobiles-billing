@@ -18,14 +18,14 @@ export const normalizePrinterType = (val: string | null | undefined): '3-inch Th
 };
 
 export const SettingsPage: React.FC = () => {
-  const [shopName, setShopName] = useState('SASTIKA MOBILES');
+  const [shopName, setShopName] = useState('SRI SASTIKAA MOBILES');
   const [gstin, setGstin] = useState('33AAAAA0000A1Z5');
   const [phone, setPhone] = useState('+91 98765 43210');
   const [address, setAddress] = useState('124 Bazaar Main Road, Madurai, Tamil Nadu - 625001');
   const [printerType, setPrinterType] = useState<string>(() => {
     return normalizePrinterType(localStorage.getItem('sastika_printer_type'));
   });
-  const [footerNote, setFooterNote] = useState('Thank you for shopping with Sastika Mobiles! Goods once sold can be exchanged within 7 days with original invoice.');
+  const [footerNote, setFooterNote] = useState('Thank you for shopping with Sri Sastikaa Mobiles! Goods once sold can be exchanged within 7 days with original invoice.');
   const [saved, setSaved] = useState(false);
   const [saving, setSaving] = useState(false);
 
@@ -114,7 +114,7 @@ export const SettingsPage: React.FC = () => {
             <div className="flex items-center gap-3">
               <img
                 src={sastikaLogo}
-                alt="Sastika Mobiles"
+                alt="Sri Sastikaa Mobiles"
                 className="w-12 h-12 rounded-xl object-contain border border-slate-200/90 shadow-2xs shrink-0"
               />
               <div>

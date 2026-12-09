@@ -122,7 +122,7 @@ export const SendReminderModal: React.FC<SendReminderModalProps> = ({
                   Template Preview (WhatsApp / SMS)
                 </span>
                 <p className="text-[11px] text-slate-600 italic leading-relaxed">
-                  "Dear Customer, Greetings from <strong>SASTIKA MOBILES</strong>. A friendly reminder that a balance payment of ₹... is due for invoice #{activeBills[0]?.invoiceNumber || 'INV-2024'}. Click here to pay via UPI QR: https://sastikamobiles.in/pay"
+                  "Dear Customer, Greetings from <strong>SRI SASTIKAA MOBILES</strong>. A friendly reminder that a balance payment of ₹... is due for invoice #{activeBills[0]?.invoiceNumber || 'INV-2024'}. Click here to pay via UPI QR: https://sastikamobiles.in/pay"
                 </p>
               </div>
 

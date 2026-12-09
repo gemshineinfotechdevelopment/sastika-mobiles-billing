@@ -23,7 +23,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   activeTab,
   onQuickNewBill,
 }) => {
-  const shopName = import.meta.env.VITE_SHOP_NAME || 'SASTIKA MOBILES';
+  const shopName = import.meta.env.VITE_SHOP_NAME || 'SRI SASTIKAA MOBILES';
 
   return (
     <header className="bg-white/95 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-30 h-14 sm:h-16 flex items-center px-3 sm:px-6 lg:px-8 transition-all">
@@ -47,7 +47,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="flex items-center gap-2 sm:gap-2.5">
             <img
               src={sastikaLogo}
-              alt="Sastika Mobiles"
+              alt="Sri Sastikaa Mobiles"
               className="w-8 h-8 rounded-lg object-contain border border-slate-200 shadow-2xs shrink-0"
             />
             <span className="font-black text-xs sm:text-sm tracking-wider text-slate-900 uppercase truncate max-w-[130px] sm:max-w-none">

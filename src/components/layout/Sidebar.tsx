@@ -43,7 +43,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   isOpen,
   setIsOpen,
 }) => {
-  const shopName = import.meta.env.VITE_SHOP_NAME || 'SASTIKA MOBILES';
+  const shopName = import.meta.env.VITE_SHOP_NAME || 'SRI SASTIKAA MOBILES';
   const shopGstin = import.meta.env.VITE_SHOP_GSTIN || '33AAAAA0000A1Z5';
 
   const menuItems: MenuItem[] = [
@@ -86,7 +86,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             {/* Logo Image */}
             <img
               src={sastikaLogo}
-              alt="Sastika Mobiles"
+              alt="Sri Sastikaa Mobiles"
               className="w-10 h-10 rounded-xl object-contain border border-slate-200/90 shadow-2xs shrink-0"
             />
             <div>

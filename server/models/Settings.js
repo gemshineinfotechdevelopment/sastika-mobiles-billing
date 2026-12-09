@@ -4,7 +4,7 @@ const settingsSchema = new mongoose.Schema(
   {
     shopName: {
       type: String,
-      default: 'Sastika Mobiles',
+      default: 'Sri Sastikaa Mobiles',
     },
     tagline: {
       type: String,
@@ -53,7 +53,7 @@ const settingsSchema = new mongoose.Schema(
       },
       printFooterNote: {
         type: String,
-        default: 'Thank you for shopping at Sastika Mobiles! Items with physical damage are not eligible for warranty.',
+        default: 'Thank you for shopping at Sri Sastikaa Mobiles! Items with physical damage are not eligible for warranty.',
       },
     },
   },

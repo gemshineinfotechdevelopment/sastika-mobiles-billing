@@ -24,11 +24,11 @@ export const InvoiceModal: React.FC<InvoiceModalProps> = ({ bill, onClose }) => 
     return parseSavedFormat(localStorage.getItem('sastika_printer_type'));
   });
 
-  const [shopName, setShopName] = useState(import.meta.env.VITE_SHOP_NAME || 'SASTIKA MOBILES');
+  const [shopName, setShopName] = useState(import.meta.env.VITE_SHOP_NAME || 'SRI SASTIKAA MOBILES');
   const [shopPhone, setShopPhone] = useState(import.meta.env.VITE_SHOP_PHONE || '+91 98765 43210');
   const [shopAddress, setShopAddress] = useState(import.meta.env.VITE_SHOP_ADDRESS || '124 Bazaar Main Road, Madurai, Tamil Nadu - 625001');
   const [shopGstin, setShopGstin] = useState(import.meta.env.VITE_SHOP_GSTIN || '33AAAAA0000A1Z5');
-  const [footerNote, setFooterNote] = useState('Thank you for shopping with Sastika Mobiles! Items with physical damage are not eligible for warranty.');
+  const [footerNote, setFooterNote] = useState('Thank you for shopping with Sri Sastikaa Mobiles! Items with physical damage are not eligible for warranty.');
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -105,7 +105,7 @@ export const InvoiceModal: React.FC<InvoiceModalProps> = ({ bill, onClose }) => 
             <div className="flex items-center gap-2.5">
               <img
                 src={sastikaLogo}
-                alt="Sastika Mobiles"
+                alt="Sri Sastikaa Mobiles"
                 className="w-7 h-7 rounded-lg object-contain bg-white/10 p-0.5 border border-slate-700 shrink-0"
               />
               <span className="font-semibold text-xs sm:text-sm">Invoice #{bill.invoiceNumber}</span>
@@ -195,7 +195,7 @@ export const InvoiceModal: React.FC<InvoiceModalProps> = ({ bill, onClose }) => 
               <div className="text-center pb-1.5 thermal-border-b border-b border-dashed border-slate-900">
                 <img
                   src={sastikaLogo}
-                  alt="Sastika Mobiles"
+                  alt="Sri Sastikaa Mobiles"
                   className="w-10 h-10 mx-auto rounded-full object-contain mb-1"
                 />
                 <p className="font-black text-xs uppercase tracking-tight">{shopName}</p>
@@ -310,7 +310,7 @@ export const InvoiceModal: React.FC<InvoiceModalProps> = ({ bill, onClose }) => 
               <div className="text-center pb-2 thermal-border-b border-b border-dashed border-slate-900">
                 <img
                   src={sastikaLogo}
-                  alt="Sastika Mobiles"
+                  alt="Sri Sastikaa Mobiles"
                   className="w-12 h-12 mx-auto rounded-full object-contain mb-1"
                 />
                 <p className="font-black text-sm uppercase tracking-tight text-slate-950">{shopName}</p>
@@ -469,7 +469,7 @@ export const InvoiceModal: React.FC<InvoiceModalProps> = ({ bill, onClose }) => 
               {/* Footer */}
               <div className="text-center pt-2 space-y-1.5 text-[10px] text-slate-700">
                 <p className="text-[9.5px] text-slate-600 leading-snug px-4">{footerNote}</p>
-                <p className="font-bold text-slate-900 tracking-wider text-[11px] pt-1">*** THANK YOU FOR VISITING SASTIKA MOBILES ***</p>
+                <p className="font-bold text-slate-900 tracking-wider text-[11px] pt-1">*** THANK YOU FOR VISITING SRI SASTIKAA MOBILES ***</p>
               </div>
             </div>
           )}
@@ -484,7 +484,7 @@ export const InvoiceModal: React.FC<InvoiceModalProps> = ({ bill, onClose }) => 
                 <div className="flex items-start gap-3">
                   <img
                     src={sastikaLogo}
-                    alt="Sastika Mobiles"
+                    alt="Sri Sastikaa Mobiles"
                     className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl object-contain border border-slate-300 shadow-2xs shrink-0 bg-white"
                   />
                   <div>
